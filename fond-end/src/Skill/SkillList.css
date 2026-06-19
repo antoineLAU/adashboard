@@ -1,0 +1,10 @@
+.liste li {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 6px ;
+}
+
+.liste li input[type="checkbox"] {
+  margin-right: 10px;
+}

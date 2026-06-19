@@ -1,0 +1,19 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid black;
+  border-radius: 8px;
+}
+
+.titre {
+  font-size: 70px;
+  margin-bottom: 20px;
+  font-family: "zrnic", sans-serif;
+}
+
+
+
+

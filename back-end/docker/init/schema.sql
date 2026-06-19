@@ -1,0 +1,11 @@
+CREATE TABLE themes (
+  id   SERIAL PRIMARY KEY,
+  name VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE skills (
+  id       SERIAL PRIMARY KEY,
+  label    VARCHAR(255) NOT NULL,
+  done     BOOLEAN NOT NULL DEFAULT FALSE,
+  theme_id INTEGER NOT NULL REFERENCES themes(id)
+);
